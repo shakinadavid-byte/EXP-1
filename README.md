@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | SHAKINA D | **Reg. No.:** | 212225230156 |
+| **Name:** | SHAKINA D | **Reg. No.:** | 212225100049 |
 
 ---
 
